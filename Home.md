@@ -1,0 +1,3 @@
+# Jenkins - In-process Script Approval
+
+Once the identified functions & libraries are approved, anyone can write a Jenkins job to read the credentials. This risk has been reduced greatly by making this job to rotate the keys every day (refer to the file aws_credentials_job.groovy). Another compensating control would be restricting access to the Jenkins job & configuration settings, logging, and monitoring.
